@@ -1,0 +1,8 @@
+CREATE TABLE accesos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    fecha DATETIME NOT NULL,
+    ip VARCHAR(45) NOT NULL,
+    nombre VARCHAR(100) NOT NULL,
+    comentario TEXT NOT NULL,
+    agente TEXT NOT NULL
+);

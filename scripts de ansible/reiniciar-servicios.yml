@@ -1,0 +1,9 @@
+- name: Reiniciar servicios críticos si se detectan caídos
+  hosts: servidor-web
+  become: yes
+  tasks:
+    - name: Reiniciar contenedor Apache
+      shell: docker restart apache
+
+    - name: Reiniciar MySQL
+      shell: docker restart mysql

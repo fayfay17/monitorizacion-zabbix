@@ -1,0 +1,3 @@
+[servidores]
+servidor-web ansible_host=192.168.1.30 ansible_user=fayserver ansible_ssh_pass=17072001
+

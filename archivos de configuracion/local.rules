@@ -1,0 +1,10 @@
+# $Id: local.rules,v 1.11 2004/07/23 20:15:44 bmc Exp $
+# ----------------
+# LOCAL RULES
+# ----------------
+# This file intentionally does not come with signatures.  Put your local
+# additions here.
+
+alert tcp any any -> $HOME_NET 22 (msg:"Intento de acceso SSH sospechoso"; sid:1000001; rev:1;)
+alert tcp any any -> 192.168.1.0/24 80 (msg:"HTTP scan"; sid:1000003;)
+alert icmp any any -> any any (msg:"Ping detectado"; sid:1000002; rev:1;)
